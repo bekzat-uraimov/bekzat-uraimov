@@ -11,11 +11,6 @@ Before code, I spent four years editing and color grading videos 🎬.
 ⚙️ Building distributed systems in C++.
    Currently working on fault-tolerant LLM inference and worker recovery.
 
-🔬 Exploring distributed systems, ML infrastructure, scheduling,
-   resource management, and fault tolerance.
-
-📚 Studying Computer Science at Bellevue College.
-
 🤝 Looking for software engineering internships and research opportunities.
 
 **Hackathons** 🏆
