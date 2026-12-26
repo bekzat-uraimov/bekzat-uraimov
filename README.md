@@ -1,30 +1,15 @@
 ## Hi, I'm Bekzat 👋
 
-I'm studying for a Bachelor of Science in Computer Science at Bellevue College in Seattle. I mostly build backends with Python, and I'm building systems in C++.
-Before code, I spent four years editing and color grading videos 🎬. 
+I'm a computer science student at Bellevue College. I build backends in Python and I'm learning systems programming in C++. I'm looking for a software engineering internship or junior role.
 
-**Right now**
+**Projects**
+- [oner-platform](https://github.com/bekzat-uraimov/oner-platform): backend for an online course platform. Blocks double charges and forged payments, with 363 automated tests. FastAPI, PostgreSQL.
+- [llm-failover](https://github.com/bekzat-uraimov/llm-failover): kill a server in the middle of an AI answer and another one finishes it, byte for byte. C++, Python.
+- [text-to-sql-lora](https://github.com/bekzat-uraimov/text-to-sql-lora): a 0.5B model fine-tuned to write SQL from plain English. With one retry on errors, correct answers went from 50.0% to 60.3% on 40 unseen databases. PyTorch.
+- [small-gpt-jax](https://github.com/bekzat-uraimov/small-gpt-jax): a 10.8M-parameter GPT that writes Shakespeare-style text. JAX, Flax.
 
-🚀 Building ONER, an online filmmaking course platform for Central Asia.
-   Backend: FastAPI, PostgreSQL, payments, DRM, and object storage.
+**Hackathons**
+- Polymarket Track winner, QuackHacks 2025. Led a team of 6 on [Poly Predictor Kit](https://github.com/bekzat-uraimov/Poly_Predictor_Kit), a Chrome extension that explains prediction-market events.
+- Best Use of AI, CodeDay Seattle 2025. Built the game loop for [AI Visual Novel Creator](https://github.com/bekzat-uraimov/AI_Visual_Novel_Creator), which turns one prompt into a playable story.
 
-⚙️ Building distributed systems in C++.
-   Currently working on fault-tolerant LLM inference and worker recovery.
-
-🤝 Looking for software engineering internships and research opportunities.
-
-**Hackathons** 🏆
-- Polymarket Track winner, QuackHacks 2025. Led a team of 6 to build a Chrome extension that uses Gemini to sum up any Polymarket event and its risks ([Poly Predictor Kit](https://github.com/bekzat-uraimov/Poly_Predictor_Kit))
-- Best Use of AI, CodeDay Seattle 2025. With my team, built a game that turns one prompt into a playable visual novel, using Gemini ([AI Visual Novel Creator](https://github.com/bekzat-uraimov/AI_Visual_Novel_Creator))
-
-**Say hi** 📫 [bekzat.dev](https://bekzat.dev) · [Resume](https://bekzat.dev/static/Bekzat_Uraimov_Resume.pdf) · bkzturaimov@gmail.com
-
-<a href="https://www.linkedin.com/in/bekzat-uraimov/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" height="32" /></a>&nbsp;&nbsp;
-<a href="https://leetcode.com/u/bekzat_uraimov/"><img src="https://cdn.simpleicons.org/leetcode/FFA116" alt="LeetCode" height="32" /></a>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bekzat-uraimov/bekzat-uraimov/output/github-snake-dark.svg" />
-    <img alt="GitHub contribution animation" src="https://raw.githubusercontent.com/bekzat-uraimov/bekzat-uraimov/output/github-snake.svg" />
-  </picture>
-</p>
+[bekzat.dev](https://bekzat.dev) · [LinkedIn](https://www.linkedin.com/in/bekzat-uraimov/) · [LeetCode](https://leetcode.com/u/bekzat_uraimov/) · bkzturaimov@gmail.com
